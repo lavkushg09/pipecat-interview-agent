@@ -138,11 +138,14 @@ celerybeat.pid
 .env
 .envrc
 .venv
+.venv1
 env/
 venv/
+venv1/
 ENV/
 env.bak/
 venv.bak/
+venv1.bak/
 
 # Spyder project settings
 .spyderproject
@@ -201,3 +204,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# ./ven*
+.venv1
+**/models/
